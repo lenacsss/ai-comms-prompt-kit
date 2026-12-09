@@ -37,3 +37,7 @@ Have a prompt that works well for your team? Open an issue or a pull request.
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use, share and adapt freely, with credit to Elena Cortés.
+
+---
+
+*Designed by Elena Cortés, built with AI assistance.*
